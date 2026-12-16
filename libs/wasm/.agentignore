@@ -1,0 +1,28 @@
+# Parser exclusions for libs/wasm.
+
+# Rust and wasm-pack generated output. Agents and parsers must not read contents.
+/wasm_engine/target/
+/wasm_engine/target/**
+wasm_engine/target/
+wasm_engine/target/**
+/wasm_engine/pkg/
+/wasm_engine/pkg/**
+wasm_engine/pkg/
+wasm_engine/pkg/**
+
+# Build artifact fallbacks.
+target/
+target/**
+pkg/
+pkg/**
+**/target/
+**/target/**
+**/pkg/
+**/pkg/**
+**/*.wasm
+
+# Tooling and caches.
+node_modules/
+node_modules/**
+.pnpm-store/
+.pnpm-store/**

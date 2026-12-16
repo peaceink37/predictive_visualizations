@@ -1,0 +1,31 @@
+[package]
+name = "wasm_engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# --- Core utilities ---
+anyhow = "1"        # ergonomic error handling
+thiserror = "1"    # custom error types (optional but useful)
+
+# --- Math / numerics (start simple, expand later) ---
+nalgebra = "0.32"  # linear algebra (vectors, matrices)
+
+# --- Serialization (you WILL need this for JS interop later) ---
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# --- Optional but very useful ---
+itertools = "0.12" # better iteration patterns
+
+# --- WASM (you won’t use immediately, but keeps things aligned) ---
+wasm-bindgen = "0.2"
+
+[dev-dependencies]
+# Testing helpers
+approx = "0.5"     # floating point comparisons
+
+
+
+[lib]
+crate-type = ["cdylib", "rlib"]

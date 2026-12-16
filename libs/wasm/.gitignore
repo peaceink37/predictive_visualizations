@@ -1,0 +1,13 @@
+# Build artifact fallbacks.
+target/
+pkg/
+*.wasm
+
+# Rust and wasm-pack generated output.
+/wasm_engine/target/
+/wasm_engine/pkg/
+
+# Tooling and caches.
+node_modules/
+.pnpm-store/
+/rust_scratchpad/hello_cargo/
